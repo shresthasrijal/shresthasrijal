@@ -37,7 +37,7 @@ Before this, between 2022-2024, I spent **2 years as a Data Analyst**, working w
 **⚙️ Backend**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" />
+  <!-- <img src="https://img.shields.io/badge/Node.js-%236DA55F.svg?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js" /> -->
   <img src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MySQL-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
   <img src="https://img.shields.io/badge/MSSQL-%2300f.svg?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="MSSQL" />
